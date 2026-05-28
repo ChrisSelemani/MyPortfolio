@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-light text-dark font-sans;
+  }
+}
+
+@layer components {
+  .section-title {
+    @apply text-4xl md:text-5xl font-bold text-center mb-12 relative;
+  }
+  
+  .section-title span {
+    @apply text-primary;
+  }
+  
+  .section-title::after {
+    content: '';
+    @apply absolute bottom-[-10px] left-1/2 transform -translate-x-1/2 w-20 h-1 bg-primary rounded-full;
+  }
+  
+  .skill-tag {
+    @apply bg-white px-5 py-2 rounded-full font-medium shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-1 hover:border-primary hover:text-primary border border-gray-200 cursor-default;
+  }
+  
+  .project-card {
+    @apply bg-light rounded-xl p-6 text-center transition-all duration-300 shadow-md hover:shadow-xl hover:-translate-y-2;
+  }
+}
